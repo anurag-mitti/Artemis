@@ -195,7 +195,7 @@ def num_queued_tasks(karton_names: Optional[list[str]] = None) -> int:
 def get_task_results(
     only_interesting: bool = True,
     page: int = Query(1, ge=1),
-    page_size: int = Query(100, ge=1),
+    page_size: int = Query(100, ge=1, le=1000),
     analysis_id: Optional[str] = None,
     search: Optional[str] = None,
 ) -> list[Dict[str, Any]]:
